@@ -104,19 +104,17 @@
                     <div>
                         <span class="progress">
                             
-                                <span style="background-color:#e34c26; width:59.674%;" class="progress-item"/>
+                                <span style="background-color:#e34c26; width:60.316%;" class="progress-item"/>
                             
-                                <span style="background-color:#DA5B0B; width:35.277%;" class="progress-item"/>
+                                <span style="background-color:#DA5B0B; width:35.657%;" class="progress-item"/>
                             
-                                <span style="background-color:#3572A5; width:4.486%;" class="progress-item"/>
+                                <span style="background-color:#3572A5; width:3.497%;" class="progress-item"/>
                             
-                                <span style="background-color:#e38c00; width:0.285%;" class="progress-item"/>
+                                <span style="background-color:#e38c00; width:0.288%;" class="progress-item"/>
                             
-                                <span style="background-color:#198CE7; width:0.104%;" class="progress-item"/>
+                                <span style="background-color:#198CE7; width:0.105%;" class="progress-item"/>
                             
-                                <span style="background-color:#f1e05a; width:0.100%;" class="progress-item"/>
-                            
-                                <span style="background-color:#336790; width:0.038%;" class="progress-item"/>
+                                <span style="background-color:#f1e05a; width:0.101%;" class="progress-item"/>
                             
                                 <span style="background-color:#663399; width:0.027%;" class="progress-item"/>
                             
@@ -132,7 +130,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">HTML</span>
-                                <span class="percent">59.674%</span>
+                                <span class="percent">60.316%</span>
                             </li>
                         
                             <li style="animation-delay: 150ms;" >
@@ -141,7 +139,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">Jupyter Notebook</span>
-                                <span class="percent">35.277%</span>
+                                <span class="percent">35.657%</span>
                             </li>
                         
                             <li style="animation-delay: 300ms;" >
@@ -150,7 +148,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">Python</span>
-                                <span class="percent">4.486%</span>
+                                <span class="percent">3.497%</span>
                             </li>
                         
                             <li style="animation-delay: 450ms;" >
@@ -159,7 +157,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">SQL</span>
-                                <span class="percent">0.285%</span>
+                                <span class="percent">0.288%</span>
                             </li>
                         
                             <li style="animation-delay: 600ms;" >
@@ -168,7 +166,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">R</span>
-                                <span class="percent">0.104%</span>
+                                <span class="percent">0.105%</span>
                             </li>
                         
                             <li style="animation-delay: 750ms;" >
@@ -177,19 +175,10 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">JavaScript</span>
-                                <span class="percent">0.100%</span>
+                                <span class="percent">0.101%</span>
                             </li>
                         
                             <li style="animation-delay: 900ms;" >
-                                <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#336790;"
-                                     viewBox="0 0 16 16" version="1.1" width="16" height="16">
-                                    <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
-                                </svg>
-                                <span class="lang">PLpgSQL</span>
-                                <span class="percent">0.038%</span>
-                            </li>
-                        
-                            <li style="animation-delay: 1050ms;" >
                                 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#663399;"
                                      viewBox="0 0 16 16" version="1.1" width="16" height="16">
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
@@ -198,7 +187,7 @@
                                 <span class="percent">0.027%</span>
                             </li>
                         
-                            <li style="animation-delay: 1200ms;" >
+                            <li style="animation-delay: 1050ms;" >
                                 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#b07219;"
                                      viewBox="0 0 16 16" version="1.1" width="16" height="16">
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
