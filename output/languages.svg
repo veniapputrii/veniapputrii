@@ -104,21 +104,21 @@
                     <div>
                         <span class="progress">
                             
-                                <span style="background-color:#DA5B0B; width:84.111%;" class="progress-item"/>
+                                <span style="background-color:#DA5B0B; width:83.788%;" class="progress-item"/>
                             
-                                <span style="background-color:#3572A5; width:13.400%;" class="progress-item"/>
+                                <span style="background-color:#3572A5; width:13.672%;" class="progress-item"/>
                             
-                                <span style="background-color:#e38c00; width:1.420%;" class="progress-item"/>
+                                <span style="background-color:#e38c00; width:1.449%;" class="progress-item"/>
                             
-                                <span style="background-color:#198CE7; width:0.403%;" class="progress-item"/>
+                                <span style="background-color:#198CE7; width:0.411%;" class="progress-item"/>
                             
-                                <span style="background-color:#f1e05a; width:0.388%;" class="progress-item"/>
+                                <span style="background-color:#f1e05a; width:0.396%;" class="progress-item"/>
                             
-                                <span style="background-color:#e34c26; width:0.137%;" class="progress-item"/>
+                                <span style="background-color:#e34c26; width:0.139%;" class="progress-item"/>
                             
-                                <span style="background-color:#663399; width:0.104%;" class="progress-item"/>
+                                <span style="background-color:#663399; width:0.106%;" class="progress-item"/>
                             
-                                <span style="background-color:#b07219; width:0.037%;" class="progress-item"/>
+                                <span style="background-color:#b07219; width:0.038%;" class="progress-item"/>
                             
                         </span>
                     </div>
@@ -130,7 +130,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">Jupyter Notebook</span>
-                                <span class="percent">84.111%</span>
+                                <span class="percent">83.788%</span>
                             </li>
                         
                             <li style="animation-delay: 150ms;" >
@@ -139,7 +139,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">Python</span>
-                                <span class="percent">13.400%</span>
+                                <span class="percent">13.672%</span>
                             </li>
                         
                             <li style="animation-delay: 300ms;" >
@@ -148,7 +148,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">SQL</span>
-                                <span class="percent">1.420%</span>
+                                <span class="percent">1.449%</span>
                             </li>
                         
                             <li style="animation-delay: 450ms;" >
@@ -157,7 +157,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">R</span>
-                                <span class="percent">0.403%</span>
+                                <span class="percent">0.411%</span>
                             </li>
                         
                             <li style="animation-delay: 600ms;" >
@@ -166,7 +166,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">JavaScript</span>
-                                <span class="percent">0.388%</span>
+                                <span class="percent">0.396%</span>
                             </li>
                         
                             <li style="animation-delay: 750ms;" >
@@ -175,7 +175,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">HTML</span>
-                                <span class="percent">0.137%</span>
+                                <span class="percent">0.139%</span>
                             </li>
                         
                             <li style="animation-delay: 900ms;" >
@@ -184,7 +184,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">CSS</span>
-                                <span class="percent">0.104%</span>
+                                <span class="percent">0.106%</span>
                             </li>
                         
                             <li style="animation-delay: 1050ms;" >
@@ -193,7 +193,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">Java</span>
-                                <span class="percent">0.037%</span>
+                                <span class="percent">0.038%</span>
                             </li>
                         
                     </ul>
